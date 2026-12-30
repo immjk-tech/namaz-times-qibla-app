@@ -1,0 +1,6 @@
+# Used by the Flutter tool.
+version:
+  revision: "fd84ba6db81a704a5cc59ea539c3ecc244c930b3"
+  channel: "stable"
+
+project_type: app

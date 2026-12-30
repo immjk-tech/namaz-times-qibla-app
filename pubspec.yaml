@@ -1,0 +1,27 @@
+name: namaz_app
+description: "Namaz (prayer) times and Qibla direction app."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.2.0
+  geolocator: ^14.2.0
+  sensors_plus: ^7.1.1
+  shared_preferences: ^2.5.3
+  timezone: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/cities.json
